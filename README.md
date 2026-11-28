@@ -1,5 +1,5 @@
 
-<h1 align="center">Hi 👋, I'm Shashe Preetham</h1>
+<h1 align="center">Hi 👋, I'm Faisal Imraan</h1>
 
 <h3 align="center">Computer Science Undergraduate | Full-Stack Developer | AI/ML Enthusiast</h3>
 
