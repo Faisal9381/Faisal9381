@@ -47,6 +47,7 @@
 | Project | Description |
 |---|---|
 | [NutriLens](https://github.com/Faisal9381/NUTRILENS) | AI-powered nutrition analysis project |
+| [DDD](https://github.com/Faisal9381/Driver-Drowsiness-Detector) | AI-powered driver drowsiness detection using OpenCV, MediaPipe and deep learning |
 
 
 ### 🎯 Areas of Interest
